@@ -1,0 +1,25 @@
+.avatar-large {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 50%;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.avatar-photo {
+  position: absolute;
+  width: 400px;
+  left: -174px;
+  top: -92px;
+}
+
+.avatar-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #12b76a;
+  color: white;
+  font-size: 44px;
+}
